@@ -25,7 +25,7 @@
 - Shell 基础：命令行与脚本入门
 - Docker 基础：容器、镜像、虚拟机与容器的区别
 
-整理入口见 [notes/pre-knowledge/README.md](./notes/pre-knowledge/README.md)，原始资料放在 [pre/](./pre/)。
+整理入口见 [notes/pre-knowledge/README.md](./notes/pre-knowledge/README.md)。
 
 ## 仓库结构
 
