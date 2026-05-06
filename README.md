@@ -42,7 +42,6 @@ projects/
   movielens-recsys/     MovieLens 推荐系统项目
 job-hunting/            岗位分析、简历描述、投递复盘
 assets/                 学习路线参考图片
-pre/                    前置知识原始课件、图片和 PDF
 ```
 
 ## 4 周时间线
