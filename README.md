@@ -8,6 +8,7 @@
 
 - 方向：推荐系统 / 搜广推实习
 - 当前阶段：从 PyTorch 与深度学习基础开始
+- 已完成/正在补充：Linux、Git、Shell、Docker 等计算机基础常识
 - 4 周产出：
   - 2 篇 PyTorch / 深度学习笔记
   - 4 篇推荐系统基础笔记
@@ -15,12 +16,24 @@
   - 1 个 MovieLens 推荐系统项目雏形
   - 1 版项目简历描述和岗位分析
 
+## 前置知识
+
+我之前已经学习过一部分计算机相关基础，作为正式进入推荐系统学习前的工程常识补充：
+
+- Linux 基础：目录结构、常用命令、权限、软件安装、实用操作
+- Git 基础：版本管理、分支、提交、合并、远程仓库
+- Shell 基础：命令行与脚本入门
+- Docker 基础：容器、镜像、虚拟机与容器的区别
+
+整理入口见 [notes/pre-knowledge/README.md](./notes/pre-knowledge/README.md)，原始资料放在 [pre/](./pre/)。
+
 ## 仓库结构
 
 ```text
 daily/                  每日短记
 weekly/                 每周总结
 notes/
+  pre-knowledge/        Linux / Git / Shell / Docker 前置知识
   deep-learning/        PyTorch 与深度学习笔记
   recsys/               推荐系统笔记
   algorithm/            算法题复盘
@@ -29,12 +42,14 @@ projects/
   movielens-recsys/     MovieLens 推荐系统项目
 job-hunting/            岗位分析、简历描述、投递复盘
 assets/                 学习路线参考图片
+pre/                    前置知识原始课件、图片和 PDF
 ```
 
 ## 4 周时间线
 
 | 周次 | 主线 | 输出 |
 | --- | --- | --- |
+| 第 0 周/穿插 | 计算机前置知识复盘 | Linux、Git、Shell、Docker 常识索引 |
 | 第 1 周 | PyTorch 速通 + 算法题 | 深度学习笔记、最小训练 demo、每日记录 |
 | 第 2 周 | 推荐系统基础上半部分 | 推荐链路、召回、排序、Embedding 笔记 |
 | 第 3 周 | 推荐系统基础下半部分 + 启动项目 | CTR、评估指标、MovieLens 数据处理与 baseline |

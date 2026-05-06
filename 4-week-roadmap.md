@@ -4,8 +4,33 @@
 
 - 主线聚焦推荐系统，LLM 只作为后续扩展方向。
 - Python 不单独安排阶段，遇到 NumPy、Pandas、Matplotlib、CSV 处理问题时再补。
+- Linux、Git、Shell、Docker 作为前置工程常识，不占用 4 周主线，只在周末或项目中复盘。
 - 算法题每天推进 1-2 题，不作为进入项目的阻塞条件。
 - 看到合适实习可以提前投，不等计划完全结束。
+
+## 第 0 阶段：计算机前置知识复盘
+
+计划天数：不单独占用主线，穿插 2-3 个晚上复盘。
+
+内容：
+
+- Linux：目录结构、常用命令、用户权限、软件安装、常见操作。
+- Git：add、commit、branch、merge、remote、push、pull、stash。
+- Shell：命令行基础、脚本基本结构、常见管道和重定向。
+- Docker：镜像、容器、Dockerfile、虚拟机和容器的区别。
+
+输出要求：
+
+- `notes/pre-knowledge/README.md`：前置知识总览。
+- `notes/pre-knowledge/linux-basics.md`：Linux 常识。
+- `notes/pre-knowledge/git-basics.md`：Git 常识。
+- `notes/pre-knowledge/shell-and-docker.md`：Shell 与 Docker 常识。
+
+验收标准：
+
+- 能用 Git 管理本仓库并推送 GitHub。
+- 能看懂 Linux 命令行、路径、权限、环境配置的常见问题。
+- 能解释 Docker 和虚拟机的基本区别。
 
 ## 第 1 周：PyTorch / 深度学习速通
 
